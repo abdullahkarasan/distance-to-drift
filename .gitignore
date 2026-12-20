@@ -1,0 +1,4 @@
+dd_data/
+results/
+.env
+__pycache__/
